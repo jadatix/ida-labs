@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "topic": "Movies",
+    "text": "In Inception, the plot unfolds with thrilling action, keeping audiences on edge through 3 hours of intense and unexpected twists!"
+  },
+  {
+    "id": 2,
+    "topic": "Movies",
+    "text": "The story of Inception keeps audiences hooked with its thrilling action and surprising twists, making every moment unforgettable."
+  },
+  {
+    "id": 3,
+    "topic": "Movies",
+    "text": "Barbie is a fun movie that has surprisingly plenty of heartwarming moments and good messages to offer! Both Margot Robbie and Ryan Gosling nailed their parts."
+  },
+  {
+    "id": 4,
+    "topic": "Technology",
+    "text": "U r always welcome! Pls check the updated NLP documentation, thx! We need to process 100 texts before tomorrow."
+  },
+  {
+    "id": 5,
+    "topic": "Technology",
+    "text": "Natural Language Processing (NLP) is exciting! It enables computers to understand human language and process unstructured data."
+  },
+  {
+    "id": 6,
+    "topic": "Databases",
+    "text": "PostgreSQL is a powerful relational database management system used for storing structured data in modern web applications."
+  },
+  {
+    "id": 7,
+    "topic": "Food & Travel",
+    "text": "Pittsburgh has some excellent new restaurants, and Boston is a city with great cuisine and historic architecture."
+  },
+  {
+    "id": 8,
+    "topic": "Food & Travel",
+    "text": "Boston is a wonderful city with great cuisine, amazing seafood restaurants, and lovely parks!"
+  }
+]
